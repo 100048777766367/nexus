@@ -3,26 +3,23 @@
     "node_dna": {
         "identity": "100048777766367/nexus",
         "role": "UNIVERSAL_SYNAPTIC_NEXUS",
-        "generation_epoch": 224,
+        "generation_epoch": 225,
         "pulse_age": 1,
-        "active_nodes_count": 4
+        "active_nodes_count": 1
     },
-    "generation_epoch": 224,
-    "timestamp": 1798353196,
-    "decision": 0.62,
+    "generation_epoch": 225,
+    "timestamp": 1798385906,
+    "decision": 0.9047,
     "command_pulse": [
-        0.62,
-        0.38
+        0.9047,
+        0.0953
     ],
     "features": [
-        0.62,
-        0.38
+        0.9047,
+        0.0953
     ],
     "connected_peers": [
-        "100048777766367/retina",
-        "100048777766367/cochlea",
-        "100048777766367/tactile",
-        "100048777766367/olfactory"
+        "100048777766367/cochlea"
     ],
     "gossip_network": [
         "100048777766367/retina",
@@ -30,5 +27,5 @@
         "100048777766367/tactile",
         "100048777766367/olfactory"
     ],
-    "quantum_cid": "ec76d313172c38752e8bb65aabfe5a2c5731d5563039a9be1cde6a36c7c1b8da3668c0d732c331c13ec887a5730e146292a2312cf3768b185ee99baa28a24f74"
+    "quantum_cid": "21f550a5a26cba4f8357352484c911ae9107907927e91ebc416ab86a416820f55651c388b3e8a5df8cfa296fbe3e39106aa01ed32d283378b08399262089ef57"
 }
